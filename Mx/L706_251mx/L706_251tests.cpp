@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include "L706_251.hpp"
+#include<locale>
 using namespace std;
 
 //печать графа
@@ -27,6 +28,7 @@ void print_order(const vector<int>& order) {
 }
 
 int main() {
+    setlocale(LC_ALL, "Russian");
     //   1 Ч 2 Ч 4
     //   |   |   |
     //   3 Ч 5 Ч 6

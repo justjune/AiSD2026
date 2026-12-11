@@ -1,5 +1,6 @@
 #include <iostream>
 #include "L501_181.hpp"
+#include <locale>
 using namespace std;
 
 void print_array(const int s[], int n) {
@@ -11,6 +12,7 @@ void print_array(const int s[], int n) {
 }
 
 int main() {
+    setlocale(LC_ALL, "Russian");
     int a[] = { 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 };
     int n = sizeof(a) / sizeof(a[0]);
 

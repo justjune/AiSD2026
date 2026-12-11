@@ -1,7 +1,7 @@
 #include "L501_181.hpp"
 using namespace std;
 
-int bin_search(item_type s[], item_type key, int low, int high) {
+int bin_search(int s[], int key, int low, int high) {
     if (low > high) { //проверка
         return -1;
     }
@@ -19,6 +19,6 @@ int bin_search(item_type s[], item_type key, int low, int high) {
     }
 }
 
-int bin_search(item_type s[], item_type key, int n) {
+int bin_search(int s[], int key, int n) {
     return bin_search(s, key, 0, n - 1);
 }

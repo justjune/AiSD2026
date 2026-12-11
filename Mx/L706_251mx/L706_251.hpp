@@ -1,5 +1,6 @@
 #pragma once
 #include <vector>
+using namespace std;
 
 vector<int> BFS(int** adj, int V, int s);//V-кол-во вершин s-начальная вершина(start) adj-матрица смежности
 //создание матрицы

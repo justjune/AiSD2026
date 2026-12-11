@@ -26,7 +26,7 @@ vector<int> BFS(int** adj, int V, int s) {
             if (adj[u][v] == 1) { //v смежна с u
                 if (state[v] == 0) { //не открыта
                     state[v] = 1; //открыта
-                    p[v] = u;
+                    parent[v] = u;
                     Q.push(v);
                 }
             }
