@@ -41,7 +41,7 @@ void bfs(vector<vector<int>>& graph, int start) {
         for (int i = 0; i < graph[v].size(); i++) {
             int y = graph[v][i];
 
-            if (!processed[y] || y == start) {
+            if (!processed[y]) {
                 process_edge(v, y);
             }
 
